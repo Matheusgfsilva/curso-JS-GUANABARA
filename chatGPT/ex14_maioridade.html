@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex14</title>
+</head>
+<body>
+    <input type="number" name="" id="idade">
+    <button id = btn>confirmar idade</button>
+    <div id = res>Digite sua idade acima</div>
+    <script>
+        let idade = document.querySelector("#idade")
+        let botao = document.querySelector("#btn")
+        let res = document.querySelector("#res")
+        botao.addEventListener("click", clicar)
+        function clicar() {
+            if ((idade.value) >= 18) {
+                res.innerHTML = "Você é de maior"
+            }
+            else {
+                res.innerHTML = "Você é de menor"
+            }
+        }
+
+    </script>
+</body>
+</html>

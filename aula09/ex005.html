@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIMEIROS PASSOS COM DOM</title>
+    <style>
+        body {
+            background-color: rgb(127, 130, 221);
+            color: antiquewhite;
+            font: normal 18pt Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Iniciando estudos com DOM</h1>
+    <p>Aqui vai o resultado</p>
+    <p>Aprendendo a usar <strong>DOM</strong> em JavaScript</p>
+    <div id = "clicar">Clique em mim</div>
+   <script>
+    var corpo = document.body
+    var p1 = document.getElementsByTagName('p')[0] //ele linkou a nova variavel p1 com o elemento 'p'[0] 
+    document.write(`está escrito assim: ${p1.innerHTML}`) 
+    p1.style.color = "blue" // mudei a cor por JavaScript porque era só um parágrafo, nao todos. em CSS eu seelcionaria os 2
+    d = document.getElementById("clicar")
+    document.write(d.innerHTML)
+    d.style.background = "green"
+    //corpo.style.background = "black" 
+    //d.innerHTML = "Outra coisa"
+   </script> 
+</body>
+</html>

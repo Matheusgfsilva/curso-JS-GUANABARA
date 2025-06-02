@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex13</title>
+</head>
+<body>
+    <input type="number" name="n1" id="n1">
+    <div id = nX >Número</div>
+    <button id = btn >Dobre</button>
+    <script>
+        let num_digitado = document.querySelector("#n1")
+        let botao = document.querySelector("#btn")
+        let num_mult = document.querySelector("#nX")
+        botao.addEventListener("click", clicar)
+        function clicar() {
+            if (num_mult.innerHTML === "Número") {
+                num_mult.innerHTML = num_digitado.value
+                let original = Number(num_mult.innerHTML)
+                let novo = original * 2
+                num_mult.innerHTML = novo
+            }
+            else {
+                let original = Number(num_mult.innerHTML)
+                let novo = original * 2
+                num_mult.innerHTML = novo
+            }
+        }
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex15</title>
+    <style>
+        body {
+            font: normal 15pt Arial;
+        }
+        div#caixa {
+            background-color: rgb(4, 248, 8);
+            color: rgb(0, 0, 0);
+            width: 200px;
+            height: 200px;
+            text-align: center;
+            line-height: 200px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div id = caixa>Passe o mouse aqui</div>
+    <script>
+        let box = document.querySelector("#caixa")
+        box.addEventListener("mouseenter", entrar)
+        box.addEventListener("click", clicar)
+        box.addEventListener("mouseout", sair)
+        function entrar() {
+            box.innerHTML = "entrou"
+        }
+        function clicar() {
+            box.innerHTML = "clicou" 
+            box.style.background = "red"
+            
+        }
+        function sair() {
+            box.innerHTML = "saiu"
+            box.style.background = "rgb(4, 248, 8)"
+        }
+    </script>
+</body>
+</html>

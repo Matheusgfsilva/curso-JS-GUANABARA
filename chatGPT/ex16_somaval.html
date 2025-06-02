@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex16</title>
+</head>
+<body>
+    <input type="number" name="" id="n1"> +
+    <input type="number" name="" id="n2"> +
+    <input type="number" name="" id="n3">
+    <button id = btn>Somar</button>
+    <div id = res>A soma desses tres valores é: </div>
+    <script>
+        let n1 = document.querySelector("#n1")
+        let n2 = document.querySelector("#n2")
+        let n3 = document.querySelector("#n3")
+        let res = document.querySelector("#res")
+        let btn = document.querySelector("#btn")
+        btn.addEventListener("click", clicar)
+        function clicar() {
+            let soma = (Number(n1.value) + Number(n2.value) + Number(n3.value))
+            res.innerHTML = `A soma desses tres valores é: <strong>${soma}</strong>`
+        }
+
+    </script>
+</body>
+</html>

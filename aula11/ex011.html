@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex11</title>
+</head>
+<body>
+    <input type="text" id = nacionalidade style="text-transform: capitalize;">
+    <button id = btn>Verificar</button>
+    <div id = res>Digite sua nacionalidade acima</div>
+    <script>
+        let nacionalidade = document.querySelector("#nacionalidade")
+        let button = document.querySelector("#btn")
+        let res = document.querySelector("#res")
+        button.addEventListener("click", verificar)
+        function verificar() {
+            if (nacionalidade.value == "Brasil") {
+                res.innerHTML = "Você é brasileiro"
+            }
+            else {
+                res.innerHTML = "Você é gringo"
+            }
+            nacionalidade.value = ""
+        }
+    </script>
+</body>
+</html>
